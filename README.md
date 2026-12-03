@@ -67,7 +67,7 @@
 
 # About Me:
 
-</div align="center">
+</div>
 
 ```javascript
 const Kaue = {
