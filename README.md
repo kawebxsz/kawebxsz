@@ -63,8 +63,11 @@
 <br>
 
 ---
+<div align="center">
 
-# 💻 About Me
+# About Me:
+
+</div align="center">
 
 ```javascript
 const Kaue = {
